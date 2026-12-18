@@ -1,0 +1,50 @@
+/* Page-specific styles. Colours come only from the theme tokens. */
+
+.drop {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1rem;
+  margin: 1.5rem 0 0.5rem; padding: 1.5rem 1rem;
+  border: 1px dashed var(--rule); border-radius: 8px;
+}
+.drop.over { border-color: var(--link); background: var(--wash); }
+.status { min-height: 1.4em; margin: 0 0 0.5rem; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0.75rem; }
+label.check { display: flex; gap: 0.5rem; align-items: flex-start; color: var(--ink-2); font-size: 0.875rem; margin: 0 0 1rem; cursor: pointer; }
+label.check input { min-height: 0; margin-top: 0.3rem; }
+
+article { margin-top: 2.5rem; }
+article > h2 { text-transform: none; overflow-wrap: anywhere; }
+.where { font-size: 0.875rem; color: var(--ink-2); margin: -0.4rem 0 0.75rem; overflow-wrap: anywhere; }
+
+.shot { margin: 0 0 1rem; background: var(--wash); border-radius: 8px; display: grid; place-items: center; min-height: 6rem; overflow: hidden; }
+.shot img { display: block; max-width: 100%; max-height: 22rem; }
+.shot p { margin: 1.5rem; color: var(--ink-2); font-size: 0.875rem; }
+
+.lead { margin-bottom: 0.75rem; }
+.note { border-left: 2px solid var(--rule); padding-left: 0.75rem; color: var(--ink); font-size: 0.9375rem; }
+
+table.facts th { width: 9.5rem; font-size: 0.875rem; font-weight: 400; color: var(--ink-2); border-bottom: 1px solid var(--rule); vertical-align: top; padding-top: 7px; }
+table.facts td { overflow-wrap: anywhere; }
+
+ul.gives { list-style: none; padding: 0; margin: 0 0 1rem; }
+ul.gives li { padding: 0.45rem 0; border-bottom: 1px solid var(--rule); }
+ul.gives li b { font-weight: 600; }
+ul.gives .ex { display: block; font-size: 0.875rem; color: var(--ink-2); overflow-wrap: anywhere; }
+.thumb { display: block; max-width: 10rem; max-height: 8rem; margin-top: 0.4rem; border-radius: 4px; }
+
+.clean { margin: 1rem 0; }
+.clean p { margin-bottom: 0.5rem; }
+.clean .actions { margin: 0.75rem 0 0; }
+
+details { margin-top: 1.25rem; }
+summary { cursor: pointer; color: var(--link); min-height: 44px; display: flex; align-items: center; }
+summary:hover { text-decoration: underline; }
+details h3 { font-size: 0.875rem; }
+details table td:first-child { width: 40%; color: var(--ink-2); font-size: 0.875rem; padding-top: 7px; }
+details table td:last-child { font-family: var(--mono); font-size: 0.8125rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+details ul { margin: 0.25rem 0 0; padding-left: 1.2rem; font-size: 0.875rem; color: var(--ink-2); }
+
+@media (max-width: 34rem) {
+  table.facts th { width: 6.5rem; }
+  details table td:first-child { width: 45%; }
+}
